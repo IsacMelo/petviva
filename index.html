@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>PetViva — Pet shop completo: banho, tosa e produtos para o seu pet</title>
+  <meta name="description" content="PetViva: banho e tosa, higiene, rações, petiscos, brinquedos e acessórios com atendimento próximo e pedidos pelo WhatsApp. Demonstração comercial fictícia da Melo Visual.">
+  <meta name="theme-color" content="#F7F1E6">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="PetViva — Pet shop completo">
+  <meta property="og:description" content="Banho e tosa, produtos e acessórios para o seu pet. Demonstração comercial da Melo Visual.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <!-- Fontes: Fraunces (títulos) + DM Sans (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- =====================================================
+       HEADER
+       Some ao rolar para baixo e volta ao rolar para cima.
+       No celular o <nav> vira um painel em tela cheia.
+       ===================================================== -->
+  <header class="site-header">
+    <div class="site-header__bar container">
+      <a class="logo" href="#inicio" aria-label="PetViva — início">Pet<em>Viva</em></a>
+
+      <nav class="nav" id="menu" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#inicio"><span aria-hidden="true">01</span>Início</a></li>
+          <li><a class="nav__link" href="#servicos"><span aria-hidden="true">02</span>Serviços</a></li>
+          <li><a class="nav__link" href="#produtos"><span aria-hidden="true">03</span>Produtos</a></li>
+          <li><a class="nav__link" href="#sobre"><span aria-hidden="true">04</span>Sobre nós</a></li>
+          <li><a class="nav__link" href="#contato"><span aria-hidden="true">05</span>Contato</a></li>
+        </ul>
+        <div class="nav__foot">
+          <a class="btn btn--primary" href="#contato" data-wa-general>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <p class="nav__note">Seg–Sex 08h–19h · Sáb 08h–17h<br>Dados demonstrativos · projeto conceitual</p>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm header-cta" href="#contato" data-wa-general>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
+          <span>WhatsApp</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="sr-only">Abrir menu</span>
+          <span class="menu-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- =====================================================
+         HERO
+         ===================================================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Pet shop completo</p>
+          <h1 class="display hero__title" id="hero-title">Quem espera você na porta merece <em>cuidado de verdade.</em></h1>
+          <p class="hero__lead">Banho e tosa, higiene, rações, brinquedos e acessórios em um só lugar, com atendimento próximo e pedidos direto pelo WhatsApp.</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#servicos">Conheça nossos serviços</a>
+            <a class="btn btn--outline" href="#contato" data-wa-general>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
+              Fale pelo WhatsApp
+            </a>
+          </div>
+
+          <ul class="hero__facts" aria-label="Destaques">
+            <li>Banho e tosa</li>
+            <li>Produtos selecionados</li>
+            <li>Atendimento pelo WhatsApp</li>
+          </ul>
+        </div>
+
+        <figure class="hero__media">
+          <div class="arch">
+            <img
+              src="assets/img/golden-1000.webp"
+              srcset="assets/img/golden-640.webp 640w, assets/img/golden-1000.webp 1000w, assets/img/golden-1600.webp 1600w"
+              sizes="(min-width: 1024px) 40vw, 90vw"
+              width="640" height="960" fetchpriority="high"
+              alt="Cachorro golden retriever correndo em direção à câmera com um brinquedo de pelúcia na boca, em um jardim">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SERVIÇOS
+         Os links "Pedir" montam uma mensagem de WhatsApp com o nome do serviço (js/main.js › initWhatsApp)
+         ===================================================== -->
+    <section class="section section--paper" id="servicos" aria-labelledby="servicos-title">
+      <div class="container services">
+        <figure class="services__media" data-reveal>
+          <div class="arch">
+            <img
+              src="assets/img/terrier-1400.webp"
+              srcset="assets/img/terrier-800.webp 800w, assets/img/terrier-1400.webp 1400w, assets/img/terrier-2000.webp 2000w"
+              sizes="(min-width: 1024px) 40vw, 90vw"
+              width="800" height="533" loading="lazy" decoding="async"
+              style="--ox: 62%"
+              alt="Cachorro preto, branco e caramelo olhando para a câmera sobre um fundo rosa claro">
+          </div>
+        </figure>
+
+        <div class="services__body">
+          <header class="section-head" data-reveal>
+            <p class="eyebrow"><span class="eyebrow__n">01</span> Serviços</p>
+            <h2 class="display" id="servicos-title">Do banho ao <em>brinquedo novo.</em></h2>
+            <p class="lead">Cuidados de rotina para o seu pet ficar limpo, confortável e com a cara de quem é bem tratado.</p>
+          </header>
+
+          <ul class="service-list">
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-bath"/></svg>
+              <div>
+                <h3 class="service__title">Banho e tosa</h3>
+                <p class="service__desc">Banho com produtos adequados ao tipo de pelo e tosa no estilo que você escolher.</p>
+                <a class="link-arrow" href="#contato" data-wa="Banho e tosa">Pedir pelo WhatsApp</a>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-scissors"/></svg>
+              <div>
+                <h3 class="service__title">Tosa higiênica</h3>
+                <p class="service__desc">Cuidado com as áreas mais delicadas, para mais conforto e limpeza no dia a dia.</p>
+                <a class="link-arrow" href="#contato" data-wa="Tosa higiênica">Pedir pelo WhatsApp</a>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-leaf"/></svg>
+              <div>
+                <h3 class="service__title">Hidratação e cuidados com a pelagem</h3>
+                <p class="service__desc">Tratamentos para deixar o pelo macio, com brilho e mais fácil de escovar.</p>
+                <a class="link-arrow" href="#contato" data-wa="Hidratação e cuidados com a pelagem">Pedir pelo WhatsApp</a>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-bubbles"/></svg>
+              <div>
+                <h3 class="service__title">Higiene e cuidados básicos</h3>
+                <p class="service__desc">Escovação, limpeza de ouvidos e corte de unhas, feitos com paciência.</p>
+                <a class="link-arrow" href="#contato" data-wa="Higiene e cuidados básicos">Pedir pelo WhatsApp</a>
+              </div>
+            </li>
+            <li class="service" data-reveal>
+              <svg class="service__icon" aria-hidden="true" focusable="false"><use href="#i-bag"/></svg>
+              <div>
+                <h3 class="service__title">Acessórios e produtos para animais</h3>
+                <p class="service__desc">Coleiras, camas, brinquedos, rações e mais, com ajuda para escolher o item certo.</p>
+                <a class="link-arrow" href="#produtos">Ver produtos</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PRODUTOS
+         Os cards são criados pelo JS a partir do array PRODUCTS (js/main.js).
+         Para trocar produtos, preços ou fotos, edite só o array.
+         ===================================================== -->
+    <section class="section section--sand" id="produtos" aria-labelledby="produtos-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">02</span> Produtos</p>
+          <h2 class="display" id="produtos-title">Tudo o que o seu pet <em>vai querer.</em></h2>
+          <p class="lead">Uma seleção para o dia a dia. Toque em “Tenho interesse” e a conversa começa já com o produto escolhido.</p>
+        </header>
+
+        <div class="filters" role="group" aria-label="Filtrar produtos por categoria" id="product-filters"></div>
+        <p class="sr-only" id="product-status" role="status" aria-live="polite"></p>
+
+        <div class="products" id="product-grid"></div>
+        <noscript><p class="fineprint">Ative o JavaScript para ver a vitrine ou fale com a gente pelo WhatsApp.</p></noscript>
+
+        <p class="fineprint">Produtos e preços fictícios, criados apenas para demonstração. Nenhuma compra é realizada no site.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         DIFERENCIAIS
+         ===================================================== -->
+    <section class="section section--forest" id="diferenciais" aria-labelledby="dif-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">03</span> Por que a PetViva</p>
+          <h2 class="display" id="dif-title">Cuidar bem é uma <em>conversa,</em> não uma fila.</h2>
+        </header>
+
+        <ol class="reasons">
+          <li class="reason" data-reveal>
+            <span class="reason__n" aria-hidden="true">01</span>
+            <h3 class="reason__title">Atendimento atencioso</h3>
+            <p>Ouvimos o tutor antes de indicar qualquer coisa. Cada pet tem o seu jeito.</p>
+          </li>
+          <li class="reason" data-reveal>
+            <span class="reason__n" aria-hidden="true">02</span>
+            <h3 class="reason__title">Bem-estar em primeiro lugar</h3>
+            <p>Tratamos cada animal com calma e paciência, no ritmo dele.</p>
+          </li>
+          <li class="reason" data-reveal>
+            <span class="reason__n" aria-hidden="true">03</span>
+            <h3 class="reason__title">Variedade de produtos</h3>
+            <p>De rações a brinquedos e acessórios, para cães, gatos e outros companheiros.</p>
+          </li>
+          <li class="reason" data-reveal>
+            <span class="reason__n" aria-hidden="true">04</span>
+            <h3 class="reason__title">Praticidade</h3>
+            <p>Pedidos e dúvidas direto pelo WhatsApp, sem complicação.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         GALERIA (composição editorial: cada foto tem a sua área no grid — veja .g-* no CSS)
+         ===================================================== -->
+    <section class="section" id="galeria" aria-labelledby="galeria-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">04</span> Galeria</p>
+          <h2 class="display" id="galeria-title">Pets que <em>alegram a casa.</em></h2>
+        </header>
+
+        <div class="gallery">
+          <figure class="g g-forest" data-reveal>
+            <img src="assets/img/corgi-floresta-1000.webp" srcset="assets/img/corgi-floresta-640.webp 640w, assets/img/corgi-floresta-1000.webp 1000w, assets/img/corgi-floresta-1600.webp 1600w"
+                 sizes="(min-width: 1024px) 33vw, 100vw" width="640" height="960" loading="lazy" decoding="async" style="--oy: 60%"
+                 alt="Corgi de peitoral correndo feliz sobre um tapete de folhas verdes em um bosque">
+          </figure>
+          <figure class="g g-frisbee" data-reveal>
+            <img src="assets/img/frisbee-1400.webp" srcset="assets/img/frisbee-800.webp 800w, assets/img/frisbee-1400.webp 1400w, assets/img/frisbee-2000.webp 2000w"
+                 sizes="(min-width: 1024px) 42vw, 100vw" width="800" height="534" loading="lazy" decoding="async" style="--ox: 55%"
+                 alt="Boston terrier correndo com um disco de borracha vermelho na boca">
+          </figure>
+          <figure class="g g-kitten" data-reveal>
+            <img src="assets/img/gatinho-pata-1000.webp" srcset="assets/img/gatinho-pata-640.webp 640w, assets/img/gatinho-pata-1000.webp 1000w"
+                 sizes="(min-width: 1024px) 25vw, 50vw" width="640" height="960" loading="lazy" decoding="async" style="--oy: 55%"
+                 alt="Gatinho dourado sentado com a pata levantada sobre um fundo azul-turquesa">
+          </figure>
+          <figure class="g g-pug" data-reveal>
+            <img src="assets/img/pug-1000.webp" srcset="assets/img/pug-640.webp 640w, assets/img/pug-1000.webp 1000w"
+                 sizes="(min-width: 1024px) 25vw, 50vw" width="640" height="891" loading="lazy" decoding="async" style="--oy: 42%"
+                 alt="Pug preto de olhos grandes usando uma jaqueta jeans">
+          </figure>
+          <figure class="g g-frenchie" data-reveal>
+            <img src="assets/img/frenchie-1000.webp" srcset="assets/img/frenchie-640.webp 640w, assets/img/frenchie-1000.webp 1000w"
+                 sizes="(min-width: 1024px) 20vw, 50vw" width="640" height="800" loading="lazy" decoding="async" style="--ox: 70%; --oy: 40%"
+                 alt="Bulldog francês de moletom amarelo olhando para trás sobre um fundo azul">
+          </figure>
+          <figure class="g g-rabbit" data-reveal>
+            <img src="assets/img/coelho-tronco-1000.webp" srcset="assets/img/coelho-tronco-640.webp 640w, assets/img/coelho-tronco-1000.webp 1000w"
+                 sizes="(min-width: 1024px) 25vw, 50vw" width="640" height="853" loading="lazy" decoding="async" style="--oy: 45%"
+                 alt="Coelho cinza de orelhas em pé sentado sobre um tronco, com fundo verde desfocado">
+          </figure>
+          <figure class="g g-puppy" data-reveal>
+            <img src="assets/img/corgi-filhote-1000.webp" srcset="assets/img/corgi-filhote-640.webp 640w, assets/img/corgi-filhote-1000.webp 1000w"
+                 sizes="(min-width: 1024px) 33vw, 50vw" width="640" height="944" loading="lazy" decoding="async" style="--oy: 50%"
+                 alt="Filhote de corgi de orelhas grandes sentado sobre um fundo laranja">
+          </figure>
+          <blockquote class="g g-quote" data-reveal>
+            <p>Todo pet tem uma personalidade. A gente adora descobrir a de cada um.</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SOBRE NÓS
+         ===================================================== -->
+    <section class="section section--paper" id="sobre" aria-labelledby="sobre-title">
+      <div class="container about">
+        <figure class="about__media" data-reveal>
+          <div class="arch">
+            <img src="assets/img/gatinho-ombro-1400.webp" srcset="assets/img/gatinho-ombro-800.webp 800w, assets/img/gatinho-ombro-1400.webp 1400w, assets/img/gatinho-ombro-2000.webp 2000w"
+                 sizes="(min-width: 1024px) 40vw, 90vw" width="800" height="559" loading="lazy" decoding="async" style="--ox: 46%"
+                 alt="Gatinho de olhos grandes apoiado no ombro de uma pessoa de suéter verde">
+          </div>
+        </figure>
+
+        <div class="about__body" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">05</span> Sobre nós</p>
+          <h2 class="display" id="sobre-title">Um pet shop pensado para <em>simplificar a rotina.</em></h2>
+          <p class="lead">A PetViva reúne banho e tosa, cuidados de higiene e uma seleção de produtos em um só lugar. A ideia é simples: o tutor fala com a gente, explica o que o pet precisa e nós cuidamos do resto, com carinho e transparência.</p>
+
+          <ol class="steps" aria-label="Como funciona o atendimento">
+            <li><span class="steps__n" aria-hidden="true">1</span><p><strong>Você chama no WhatsApp</strong> e conta o que o seu pet precisa.</p></li>
+            <li><span class="steps__n" aria-hidden="true">2</span><p><strong>Combinamos</strong> serviço, produto e horário.</p></li>
+            <li><span class="steps__n" aria-hidden="true">3</span><p><strong>Seu pet recebe</strong> o cuidado que merece.</p></li>
+          </ol>
+          <p class="fineprint">Texto institucional demonstrativo, sem dados reais da empresa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         DEPOIMENTOS (fictícios)
+         ===================================================== -->
+    <section class="section section--sand" id="depoimentos" aria-labelledby="dep-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">06</span> Depoimentos</p>
+          <h2 class="display" id="dep-title">Tutores <em>satisfeitos.</em></h2>
+        </header>
+
+        <div class="quotes">
+          <figure class="quote" data-reveal>
+            <span class="quote__tag">Depoimento ilustrativo</span>
+            <blockquote>“Cheguei com dúvida sobre a ração e saí com tudo resolvido pelo WhatsApp.”</blockquote>
+            <figcaption>Tutor demonstrativo 01</figcaption>
+          </figure>
+          <figure class="quote" data-reveal>
+            <span class="quote__tag">Depoimento ilustrativo</span>
+            <blockquote>“Meu cachorro volta do banho cheiroso e tranquilo. Dá para ver o cuidado.”</blockquote>
+            <figcaption>Tutor demonstrativo 02</figcaption>
+          </figure>
+          <figure class="quote" data-reveal>
+            <span class="quote__tag">Depoimento ilustrativo</span>
+            <blockquote>“Atendimento rápido, sem enrolação, e os brinquedos que escolhi fizeram sucesso.”</blockquote>
+            <figcaption>Tutor demonstrativo 03</figcaption>
+          </figure>
+        </div>
+        <p class="fineprint">Conteúdo fictício, escrito para demonstração. Não são avaliações de clientes reais.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CONTATO E LOCALIZAÇÃO
+         O formulário não envia nada a servidor: ele monta a mensagem e abre o WhatsApp (js/main.js › initQuote)
+         ===================================================== -->
+    <section class="section section--forest" id="contato" aria-labelledby="contato-title">
+      <div class="container contact">
+        <div class="contact__info" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__n">07</span> Contato</p>
+          <h2 class="display" id="contato-title">Vamos conversar sobre o seu <em>pet?</em></h2>
+          <p class="lead">Peça um orçamento ou tire dúvidas. Respondemos pelo WhatsApp.</p>
+
+          <a class="btn btn--primary btn--lg" href="#contato" data-wa-general>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <p class="fineprint fineprint--light">Número demonstrativo: <strong data-whatsapp-display>(00) 00000-0000</strong>. Nenhuma mensagem real é enviada.</p>
+
+          <dl class="info">
+            <div><dt>Endereço</dt><dd>Rua Exemplo, 000 — Bairro Demonstrativo<br>Cidade/UF <span class="tag">endereço fictício</span></dd></div>
+            <div><dt>Horários</dt><dd>Segunda a sexta: 08h – 19h<br>Sábado: 08h – 17h<br>Domingo: fechado <span class="tag">horários fictícios</span></dd></div>
+            <div><dt>Contato</dt><dd>contato@petviva.example<br>@petviva (demonstrativo)</dd></div>
+          </dl>
+
+          <div class="map-slot" role="img" aria-label="Espaço reservado para o mapa">
+            <svg class="map-slot__pin" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg>
+            <span>Espaço reservado para o mapa</span>
+          </div>
+        </div>
+
+        <form class="form" id="quote-form" data-reveal>
+          <h3 class="form__title">Peça um orçamento</h3>
+
+          <div class="field">
+            <label class="field__label" for="q-name">Seu nome</label>
+            <input class="field__control" id="q-name" name="name" type="text" autocomplete="given-name" maxlength="60" required placeholder="Como devemos te chamar?">
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label class="field__label" for="q-pet">Tipo de pet</label>
+              <select class="field__control" id="q-pet" name="pet" required>
+                <option value="">Selecione</option>
+                <option>Cachorro</option>
+                <option>Gato</option>
+                <option>Coelho</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="q-interest">Interesse</label>
+              <select class="field__control" id="q-interest" name="interest" required>
+                <option value="">Selecione</option>
+                <option>Banho e tosa</option>
+                <option>Tosa higiênica</option>
+                <option>Hidratação e pelagem</option>
+                <option>Higiene e cuidados básicos</option>
+                <option>Rações e petiscos</option>
+                <option>Brinquedos</option>
+                <option>Coleiras, guias, camas e acessórios</option>
+                <option>Produtos de higiene</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="q-note">Observações <span class="field__opt">(opcional)</span></label>
+            <textarea class="field__control field__control--area" id="q-note" name="note" rows="3" maxlength="300" placeholder="Raça, porte, o que você procura..."></textarea>
+          </div>
+
+          <button class="btn btn--primary btn--block" type="submit">Enviar pelo WhatsApp</button>
+          <p class="form__status" id="quote-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo logo--light" href="#inicio" aria-label="PetViva — voltar ao topo">Pet<em>Viva</em></a>
+        <p class="footer__tagline">Cuidado de verdade para quem espera você na porta.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Rodapé">
+        <h2 class="footer__title">Navegação</h2>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Serviços</h2>
+        <ul>
+          <li>Banho e tosa</li>
+          <li>Tosa higiênica</li>
+          <li>Hidratação e pelagem</li>
+          <li>Higiene e cuidados básicos</li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2 class="footer__title">Contato (demonstrativo)</h2>
+        <ul>
+          <li>WhatsApp: <span data-whatsapp-display>(00) 00000-0000</span></li>
+          <li>contato@petviva.example</li>
+          <li>Rua Exemplo, 000 — Cidade/UF</li>
+          <li>Instagram: @petviva</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__legal">
+      <p>Projeto conceitual desenvolvido pela <strong>Melo Visual</strong>. Marca, produtos, preços, endereço, contatos e depoimentos são fictícios.</p>
+      <p>Fotografias: Unsplash. © 2026 PetViva (conceito). Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Ícones (sprite SVG): usados com <use href="#i-nome"> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3.2 20.8l1.5-4.6A8.7 8.7 0 1 1 8 19.5l-4.8 1.3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8.6c-.4.9-.2 2.2.9 3.6 1.2 1.6 2.6 2.5 3.9 2.7.8.1 1.6-.4 1.9-1.1l-1.8-1-.8.8c-.9-.3-1.8-1.1-2.3-2l.7-.8-.9-1.9c-.5.1-1.1.3-1.6.7Z" fill="currentColor"/></symbol>
+      <symbol id="i-bath" viewBox="0 0 24 24"><path d="M12 3c3.2 4.1 5.6 6.9 5.6 10a5.6 5.6 0 1 1-11.2 0C6.4 9.9 8.8 7.100 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.500 14a2.600 2.600 0 0 0 2.300 2.300" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+      <symbol id="i-scissors" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="6" cy="6.500" r="2.700"/><circle cx="6" cy="17.500" r="2.700"/><path d="M8.200 8.200 20 18M8.200 15.800 20 6"/></g></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C4.500 10.500 10 5 19.500 4.500 19 14 13.500 19.500 5 19Z"/><path d="M5 19 13 11"/></g></symbol>
+      <symbol id="i-bubbles" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9.500" cy="14.500" r="5.500"/><circle cx="17.500" cy="6.500" r="2.800"/><circle cx="18.500" cy="17" r="1.600"/></g></symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M5 8.500h14l-1 11.500H6L5 8.500Z"/><path d="M9 8.500V7a3 3 0 0 1 6 0v1.500"/></g></symbol>
+      <symbol id="i-pin" viewBox="0 0 28 36"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 1C7 1 1.500 6.400 1.500 13.200 1.500 22 14 35 14 35s12.500-13 12.500-21.800C26.500 6.400 21 1 14 1Z"/><circle cx="14" cy="13" r="4.500"/></g></symbol>
+    </defs>
+  </svg>
+</body>
+</html>
