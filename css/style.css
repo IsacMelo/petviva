@@ -348,8 +348,15 @@ html.menu-open .nav { visibility: visible; opacity: 1; transition-delay: 0s; }
 .product__cat { font: 700 .66rem/1 var(--font-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--coral); }
 .product__name { margin-top: 8px; font: 600 1.05rem/1.25 var(--font-serif); letter-spacing: -.01em; }
 .product__desc {
-  margin-top: 6px; font-size: .82rem; line-height: 1.45; color: var(--ink-soft);
-  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  margin-top: 6px;
+  font-size: .82rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  display: -webkit-box;
+  line-clamp: 3;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .product__foot { margin-top: auto; padding-top: 14px; display: grid; gap: 10px; }
 .product__price { display: flex; flex-direction: column; line-height: 1.2; }
